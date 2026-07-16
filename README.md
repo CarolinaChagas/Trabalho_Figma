@@ -4,7 +4,9 @@
 
 #### Nome do projeto: Ahşap Marcenaria
 
-Link do Portfólio no Figma:
+Link do Portfólio no Figma: https://www.figma.com/design/jzR3NTCJl5uBEuFV5Glqan/Avalia%C3%A7%C3%A3o-Figma?node-id=1480-0&t=R7pHKvJPgp5jkvrF-1
+
+Link do Dev Mode do Figma: https://www.figma.com/design/jzR3NTCJl5uBEuFV5Glqan/Avalia%C3%A7%C3%A3o-Figma?node-id=1480-0&m=dev&t=R7pHKvJPgp5jkvrF-1
 
 ### Tipo do Portfólio 
 
